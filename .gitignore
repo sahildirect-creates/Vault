@@ -1,0 +1,4 @@
+node_modules
+vault.db
+dist
+.DS_Store
