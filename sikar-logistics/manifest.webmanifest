@@ -1,0 +1,12 @@
+{
+  "name": "Sachin Transport, Sikar",
+  "short_name": "Sachin Transport",
+  "description": "Full truck load & goods transport service in Sikar, Rajasthan.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b3d91",
+  "theme_color": "#0b3d91",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
